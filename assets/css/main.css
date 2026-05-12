@@ -1,0 +1,330 @@
+/* --- Navegación (Tu código) --- */
+.barra-navegacion {
+    background-color: rgba(5, 8, 22, 0.85);
+    backdrop-filter: var(--blur-panel);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--color-borde-neon);
+    box-shadow: 0 4px 20px rgba(0, 217, 255, 0.08);
+}
+
+.logo-minimalista {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--color-texto);
+    text-shadow: 0 0 10px rgba(0, 217, 255, 0.2);
+}
+
+.logo-minimalista::before {
+    content: "<";
+    color: var(--color-acento);
+}
+.logo-minimalista::after {
+    content: ">";
+    color: var(--color-acento);
+}
+
+.menu-enlace {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-btn {
+    background: none;
+    border: none;
+    color: var(--color-texto-secundario);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-btn.activo {
+    color: var(--color-acento);
+    font-weight: 600;
+    position: relative;
+}
+
+.nav-btn.activo::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--color-acento);
+    box-shadow: 0 0 10px var(--color-acento);
+}
+
+/* --- Perfil y Cabecera --- */
+.perfil-contenedor {
+    padding: 2rem;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.perfil-cabecera {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.perfil-imagen-wrapper {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 1.5rem auto;
+    border-radius: 50%;
+    background: var(--gradiente-neon);
+    padding: 4px;
+    box-shadow: 0 0 20px var(--color-glow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.perfil-imagen-wrapper img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--color-fondo);
+    display: block;
+}
+
+.perfil-nombre {
+    font-size: 2.5rem;
+    color: var(--color-texto);
+    margin-bottom: 0.5rem;
+}
+
+.perfil-titulo {
+    color: var(--color-acento);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.perfil-descripcion {
+    color: var(--color-texto-secundario);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+/* --- Botones Terminal --- */
+.perfil-enlaces {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.btn-terminal {
+    padding: 0.5rem 1.5rem;
+    border: 1px solid var(--color-acento);
+    color: var(--color-acento);
+    text-decoration: none;
+    font-family: monospace;
+    transition: 0.3s;
+}
+
+.btn-terminal:hover {
+    background: var(--color-acento);
+    color: var(--color-fondo);
+}
+
+/* --- Terminales Verticales --- */
+.perfil-secciones-verticales {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.terminal-box {
+    background: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    font-family: monospace;
+}
+
+.terminal-header {
+    background: var(--color-superficie-hover);
+    color: var(--color-acento);
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--color-borde-neon);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.lista-terminal {
+    list-style: none;
+    padding: 15px;
+}
+
+.skill-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--color-borde);
+}
+
+.skill-item-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 0;
+    border-bottom: 1px dashed var(--color-borde);
+}
+
+.skill-item:last-child,
+.skill-item-vertical:last-child {
+    border: none;
+}
+
+.label {
+    color: var(--color-texto-secundario);
+    font-weight: bold;
+}
+.valor {
+    color: var(--color-acento);
+    line-height: 1.5;
+}
+.valor-exito {
+    color: var(--color-exito);
+}
+.valor-acento {
+    color: var(--color-acento);
+}
+/* Inicio */
+.inicio-contenedor {
+    animation: fadeIn 0.5s ease;
+    width: 90%;
+    max-width: 700px;
+    margin: 2rem auto;
+}
+
+.terminal-welcome {
+    margin-bottom: 2rem;
+    border-left: 4px solid var(--color-acento);
+    padding-left: 1rem;
+}
+
+.typing-text {
+    font-family: monospace;
+    font-size: 1.5rem;
+    color: var(--color-acento);
+}
+
+/* --- Lista de Proyectos --- */
+.proyectos-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.proyecto-card {
+    background: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: 4px;
+    width: 100%;
+    overflow: hidden;
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.proyecto-card:hover {
+    border-color: var(--color-acento);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 217, 255, 0.1);
+}
+
+/* --- Cabecera de la Tarjeta --- */
+.card-header {
+    background: var(--color-superficie-hover);
+    padding: 0.6rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-exito);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--color-exito);
+}
+
+.folder-name {
+    font-family: monospace;
+    font-size: 0.85rem;
+    color: var(--color-texto);
+}
+
+/* --- Cuerpo --- */
+.card-body {
+    padding: 1.2rem;
+}
+
+.tags {
+    color: var(--color-acento);
+    font-family: monospace;
+    font-size: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.description {
+    color: var(--color-texto-secundario);
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.colaboracion {
+    font-size: 0.8rem;
+    border-top: 1px solid var(--color-borde);
+    margin-top: 1rem;
+    padding-top: 0.8rem;
+    color: var(--color-texto-apagado);
+}
+
+.entidad {
+    color: var(--color-texto);
+    font-weight: bold;
+}
+/* --- Android --- */
+@media (max-width: 768px) {
+    .perfil-contenedor {
+        padding: 1rem;
+    }
+    .perfil-nombre {
+        font-size: 1.8rem;
+    }
+    .skill-item {
+        flex-direction: column;
+    }
+    .perfil-enlaces {
+        flex-direction: column;
+    }
+    .btn-terminal {
+        text-align: center;
+    }
+    /*  */
+    .inicio-contenedor {
+        width: 95%;
+        margin: 1rem auto;
+    }
+
+    .typing-text {
+        font-size: 1.2rem;
+    }
+
+    .proyecto-card:hover {
+        transform: none;
+    }
+}

@@ -1,0 +1,62 @@
+:root {
+    /* Fondos */
+    --color-fondo: #050816;
+    --color-fondo-secundario: #0b1120;
+    --color-superficie: #111827;
+    --color-superficie-hover: #172033;
+
+    /* Bordes */
+    --color-borde: #1f2937;
+    --color-borde-neon: #00d9ff44;
+
+    /* Texto */
+    --color-texto: #f5f7ff;
+    --color-texto-secundario: #9ca3af;
+    --color-texto-apagado: #6b7280;
+
+    /* ===== Azul Neón ===== */
+    --color-acento: #00d9ff;
+    --color-acento-hover: #38e8ff;
+    --color-acento-oscuro: #0095b8;
+
+    /* Extras */
+    --color-glow: #00d9ff88;
+    --color-sombra: rgba(0, 217, 255, 0.15);
+
+    /* ===== Estados ===== */
+    --color-exito: #00ff9d;
+    --color-alerta: #ffb703;
+    --color-error: #ff4d6d;
+
+    /* ===== Tipografía ===== */
+    --fuente-principal:
+        system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        sans-serif;
+
+    /* ===== Efectos ===== */
+    --blur-panel: blur(14px);
+
+    /* ===== Gradientes ===== */
+    --gradiente-neon: linear-gradient(
+        135deg,
+        #00d9ff 0%,
+        #007cf0 50%,
+        #00f7ff 100%
+    );
+
+    --gradiente-fondo: linear-gradient(180deg, #050816 0%, #0b1120 100%);
+}
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+    line-height: 1.6;
+    overflow-x: hidden;
+}

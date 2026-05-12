@@ -1,0 +1,18 @@
+[
+  {
+    "label": "Levantar Servicio (Localhost)",
+    "command": "npx",
+    "args": ["serve", "."],
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "description": "Levanta un servidor local. Ideal para proyectos web con JS.",
+  },
+  {
+    "label": "Abrir Archivo Directo (Sin servidor)",
+    "command": "explorer",
+    "args": ["index.html"],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": true,
+    "description": "Fuerza a Windows a abrir el HTML en tu navegador predeterminado.",
+  }
+]
